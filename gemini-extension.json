@@ -1,0 +1,16 @@
+{
+  "name": "alozen",
+  "version": "1.0.0",
+  "description": "Connect Google Gemini CLI to your AloZen digital office employee to delegate operational tasks and check live task status via OAuth 2.1.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "alozen": {
+      "description": "AloZen Remote MCP Server (OAuth 2.1 + PKCE, tenant-isolated)",
+      "httpUrl": "https://dashboard.alozen.de/mcp",
+      "authProviderType": "dynamic_discovery",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}
