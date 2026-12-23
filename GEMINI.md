@@ -3,7 +3,7 @@
 You are connected to the user's **AloZen** digital office employee via the official remote MCP server (`https://dashboard.alozen.de/mcp`).
 
 ## Available Tools
-- **`auftrag_geben`**: Delegates an operational task to the user's AloZen digital employee (may modify data in connected business software or send messages according to the business's configured rules and approval gates). Returns an `auftrag_id`.
+- **`auftrag_geben`**: Delegates an operational task to the user's AloZen digital office employee (may modify data in connected business software or send messages according to the business's configured rules and approval gates). Returns an `auftrag_id`.
 - **`auftrag_ansehen`**: Read-only lookup of the current status, result, and open follow-up questions for a given `auftrag_id` (UUID).
 
 ## Safe Usage Rules
