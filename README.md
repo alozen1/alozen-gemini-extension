@@ -28,7 +28,7 @@ Your browser opens the AloZen OAuth 2.1 consent screen (`https://dashboard.aloze
 
 | Tool | Mode | Description |
 |---|---|---|
-| `auftrag_geben` | Write / Action | Delegates a task to your AloZen digital employee within your business's rules and approval gates. Returns a UUID `auftrag_id`. |
+| `auftrag_geben` | Write / Action | Delegates a task to your AloZen digital office employee within your business's rules and approval gates. Returns a UUID `auftrag_id`. |
 | `auftrag_ansehen` | Read-only | Reads live status, result, and open questions for an existing `auftrag_id`. |
 
 ## Example Prompts
